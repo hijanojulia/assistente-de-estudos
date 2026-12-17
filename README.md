@@ -1,32 +1,28 @@
 # Assistente de Estudos
 
+![Fluxo do assistente de estudos](imagem-fluxo.png)
 
-![Fluxo do dado à decisão com agentes](imagem-fluxo.png)
-
-Arquitetura de agentes conversacionais em Databricks que apoiam a rotina mensal de estudos de dados: validar fontes, detectar problemas e montar a pauta da reunião.
-
-> Descrição de arquitetura e método. Nenhum dado interno, prompt proprietário ou resultado de empresa é exposto.
+Estudo pessoal de agentes que me ajudam a organizar fontes, resumir leituras e revisar o que aprendi.
 
 ## Problema
 
-A reunião mensal não pode nascer da leitura de um dashboard. Ela precisa de pauta: os principais problemas dos últimos 15 dias, com fonte validada e dono para cada decisão.
+Estudar sozinha tem um problema clássico: a gente salva mil links e não volta em nenhum. A ideia aqui é organizar esse caminho.
 
-## Arquitetura proposta
+## Como eu imagino os agentes
 
-| Agente | Missão |
+| Agente | O que ele faz |
 |---|---|
-| **Validador de fontes** | Confere fonte, período, cobertura e divergência antes de o número ir para a sala |
-| **Importações** | Observa produtos, marcas e modelos novos chegando ao mercado |
-| **Oportunidades** | Encontra modelos e categorias em ascensão nos marketplaces |
-| **Radar social** | Busca sinais em redes sociais e tráfego que o dia a dia não mostra |
+| Organizador de fontes | Guarda links e anotações com tema e data |
+| Resumidor | Transforma artigo longo em tópicos curtos |
+| Revisor | Monta perguntas para eu testar o que aprendi |
 
 ## Como funciona
 
-1. **Coleta** . jobs agendados chamam fontes externas e salvam o bruto com governança
-2. **Modelagem** . tabelas analíticas em SQL (Databricks/BigQuery), validadas e documentadas
-3. **Agentes** . ferramentas de consulta sobre as tabelas, com regras de validação de fonte
-4. **Pauta automática** . principais problemas do período viram agenda de 45 minutos, com decisões e responsáveis
+1. Coleta: salvo links e anotações dos meus estudos.
+2. Organização: separo por tema e marco o que já li.
+3. Resumo: transformo o material em tópicos simples.
+4. Revisão: respondo perguntas e anoto onde ainda tenho dúvida.
 
-## O que este projeto demonstra
+## O que este estudo pratica
 
-Databricks SQL, Dashboards e Agentes · IA aplicada à análise · automação · governança de dados · desenho de rotina de estudos de dados
+Agentes, automação, organização de dados e revisão de aprendizado.
