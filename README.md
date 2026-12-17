@@ -1,9 +1,9 @@
-# Agente de Inteligência de Mercado
+# Assistente de Estudos
 
 
 ![Fluxo do dado à decisão com agentes](imagem-fluxo.png)
 
-Arquitetura de agentes conversacionais em Databricks que apoiam a rotina mensal de inteligência de mercado: validar fontes, detectar problemas e montar a pauta da reunião.
+Arquitetura de agentes conversacionais em Databricks que apoiam a rotina mensal de estudos de dados: validar fontes, detectar problemas e montar a pauta da reunião.
 
 > Descrição de arquitetura e método. Nenhum dado interno, prompt proprietário ou resultado de empresa é exposto.
 
@@ -22,11 +22,11 @@ A reunião mensal não pode nascer da leitura de um dashboard. Ela precisa de pa
 
 ## Como funciona
 
-1. **Coleta** — jobs agendados chamam fontes externas e salvam o bruto com governança
-2. **Modelagem** — tabelas analíticas em SQL (Databricks/BigQuery), validadas e documentadas
-3. **Agentes** — ferramentas de consulta sobre as tabelas, com regras de validação de fonte
-4. **Pauta automática** — principais problemas do período viram agenda de 45 minutos, com decisões e responsáveis
+1. **Coleta** . jobs agendados chamam fontes externas e salvam o bruto com governança
+2. **Modelagem** . tabelas analíticas em SQL (Databricks/BigQuery), validadas e documentadas
+3. **Agentes** . ferramentas de consulta sobre as tabelas, com regras de validação de fonte
+4. **Pauta automática** . principais problemas do período viram agenda de 45 minutos, com decisões e responsáveis
 
 ## O que este projeto demonstra
 
-Databricks SQL, Dashboards e Agentes · IA aplicada à análise · automação · governança de dados · desenho de rotina de inteligência de mercado
+Databricks SQL, Dashboards e Agentes · IA aplicada à análise · automação · governança de dados · desenho de rotina de estudos de dados
